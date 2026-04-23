@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+venv/
+.venv/
+env/
+
+security_report.md
+
+*.log

@@ -1,0 +1,47 @@
+# ============================================================
+# WARNING: This file is INTENTIONALLY VULNERABLE.
+# These package versions contain known CVEs and are used solely
+# to demonstrate what the security scanner can detect.
+# DO NOT install these in a production environment.
+# ============================================================
+
+# Web framework — Flask 0.12.4 (CVE-2018-1000656: ReDoS in URL routing)
+Flask==0.12.4
+
+# Serialisation — PyYAML 3.13 (CVE-2017-18342: arbitrary code exec via yaml.load)
+PyYAML==3.13
+
+# HTTP client — requests 2.18.4 (CVE-2018-18074: credential leakage on redirect)
+requests==2.18.4
+
+# XML parsing — lxml 3.7.3 (CVE-2018-19787: XSS via SVG/HTML5 parsing)
+lxml==3.7.3
+
+# Django — Django 2.0.1 (CVE-2019-6975: memory exhaustion; CVE-2019-3498: content spoof)
+Django==2.0.1
+
+# SQL ORM — SQLAlchemy 1.1.18 (CVE-2019-7164: SQL injection via order_by)
+SQLAlchemy==1.1.18
+
+# Crypto — Pillow 5.0.0 (CVE-2019-19911: DoS via crafted image)
+Pillow==5.0.0
+
+# Template engine — Jinja2 2.10 (CVE-2019-10906: sandbox escape)
+Jinja2==2.10
+
+# Authentication — python-jwt 2.1.0 (CVE-2022-39227: signature bypass)
+python-jwt==2.1.0
+
+# XML-RPC — defusedxml NOT included — using the vulnerable stdlib xml module instead
+
+# Markdown — Markdown 2.6.11 (XSS if used with unsafe extensions)
+Markdown==2.6.11
+
+# Cryptography — cryptography 1.9 (multiple CVEs: timing attacks, weak defaults)
+cryptography==1.9
+
+# Paramiko — paramiko 1.18.5 (CVE-2018-1000805: remote code execution)
+paramiko==1.18.5
+
+# urllib3 — urllib3 1.22 (CVE-2018-20060, CVE-2019-11324: CRLF injection, cert validation)
+urllib3==1.22

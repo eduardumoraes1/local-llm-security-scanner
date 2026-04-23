@@ -1,0 +1,34 @@
+{
+  "name": "vulnerable-sample-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable Node.js application for security scanner demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev":   "nodemon index.js"
+  },
+  "dependencies": {
+    "express":          "4.17.1",
+    "lodash":           "4.17.4",
+    "node-serialize":   "0.0.4",
+    "jsonwebtoken":     "8.5.1",
+    "axios":            "0.19.0",
+    "mongoose":         "5.9.7",
+    "marked":           "0.3.6",
+    "handlebars":       "4.0.11",
+    "js-yaml":          "3.12.0",
+    "minimist":         "1.2.0",
+    "tar":              "2.2.1",
+    "follow-redirects": "1.11.0",
+    "ansi-regex":       "2.1.1",
+    "path-parse":       "1.0.6",
+    "serialize-javascript": "1.9.1",
+    "npmconf":          "2.1.2"
+  },
+  "devDependencies": {
+    "nodemon": "2.0.7"
+  },
+  "engines": {
+    "node": ">=10.0.0"
+  }
+}
